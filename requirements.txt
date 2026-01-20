@@ -1,0 +1,15 @@
+# Telegram API
+python-telegram-bot>=21.0
+
+# Database & ORM
+sqlalchemy>=2.0.0
+psycopg[binary]>=3.1.0  # Modern driver for Postgres 18
+alembic>=1.13.0        # Database migrations
+
+# Cache & Speed
+redis>=5.0.0           # Supports Redis 8 native features
+
+# Utilities
+python-dotenv>=1.0.0   # Environment variable management
+pydantic-settings>=2.2.0 # Strict config validation (Optional but recommended)
+Pillow>=10.0.0         # Image processing

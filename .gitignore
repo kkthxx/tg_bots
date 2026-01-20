@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.Python
+build/
+dist/
+
+# PyCharm / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project Secrets (CRITICAL)
+.env
+.env.*
+!.env.example
+
+# Docker / System
+.docker/
+*.log
+docker-compose.override.yml
+
+# Database / Local Storage
+postgres_data/
+redis_data/
+*.sqlite3
